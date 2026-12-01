@@ -781,9 +781,12 @@ tailwind.config = {
       <a href="#team"     class="text-[12px] font-semibold uppercase tracking-[0.15em] text-ink-muted hover:text-ocean">Team</a>
       <a href="#faq"      class="text-[12px] font-semibold uppercase tracking-[0.15em] text-ink-muted hover:text-ocean">FAQ</a>
     </div>
+    <div class="flex items-center gap-3 shrink-0">
+    <a href="#donate" class="inline-flex items-center border-2 border-ocean text-ocean hover:bg-ocean hover:text-white text-[11px] font-bold uppercase tracking-[0.2em] px-5 py-3 rounded-full transition-colors">Donate</a>
     <a href="#contact" class="hidden md:inline-flex items-center gap-2 bg-ocean hover:bg-ocean-deep text-white text-[11px] font-bold uppercase tracking-[0.2em] px-6 py-3.5 rounded-full transition-colors">
       Book a Call <span class="inline-flex items-center text-base"><svg viewBox="0 0 24 24" fill="currentColor" class="inline-block" style="width:1em;height:1em;vertical-align:-0.15em"><path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" fill="none"/></svg></span>
     </a>
+    </div>
   </div>
 </nav>
 
@@ -1067,6 +1070,34 @@ tailwind.config = {
   </div>
 </section>
 
+<!-- ═══ DONATE ═══ -->
+<section id="donate" class="py-20 lg:py-24 bg-white">
+  <div class="max-w-3xl mx-auto px-6 lg:px-10 text-center">
+    <div class="text-seaglass text-[11px] font-bold uppercase tracking-[0.25em] mb-3">Personal donations</div>
+    <h2 class="font-display font-800 text-ocean text-3xl lg:text-4xl leading-tight tracking-tight mb-5">Make a donation</h2>
+    <p class="text-ink-muted text-lg leading-relaxed mb-10">Your donation helps Mind Thrive Wellbeing continue our work supporting people affected by mental health difficulties and domestic abuse. You can make a one-off or regular donation to support our work.</p>
+    <div class="space-y-8">
+      <div>
+        <div class="text-xs font-bold text-ink-muted uppercase tracking-widest mb-4">One-off</div>
+        <div class="flex flex-wrap justify-center gap-3">
+          <a href="https://donate.stripe.com/cNieVc8g99mM3E68VE7N608" class="inline-flex items-center justify-center min-w-[7.5rem] bg-seaglass hover:bg-seaglass-light text-white font-bold text-sm px-6 py-3 rounded-full transition-colors">£10</a>
+          <a href="https://donate.stripe.com/7sY5kCdAt6aA0rUb3M7N609" class="inline-flex items-center justify-center min-w-[7.5rem] bg-seaglass hover:bg-seaglass-light text-white font-bold text-sm px-6 py-3 rounded-full transition-colors">£25</a>
+          <a href="https://donate.stripe.com/3cIeVc3ZT56wdeGefY7N60a" class="inline-flex items-center justify-center min-w-[7.5rem] bg-seaglass hover:bg-seaglass-light text-white font-bold text-sm px-6 py-3 rounded-full transition-colors">£50</a>
+          <a href="https://donate.stripe.com/dRm6oG8g9eH6gqS7RA7N607" class="inline-flex items-center justify-center min-w-[7.5rem] border-2 border-ocean text-ocean hover:bg-ocean hover:text-white font-bold text-sm px-6 py-3 rounded-full transition-colors">Other amount</a>
+        </div>
+      </div>
+      <div>
+        <div class="text-xs font-bold text-ink-muted uppercase tracking-widest mb-4">Monthly</div>
+        <div class="flex flex-wrap justify-center gap-3">
+          <a href="https://buy.stripe.com/aFaaEW3ZTgPegqSefY7N60b" class="inline-flex items-center justify-center min-w-[7.5rem] bg-seaglass hover:bg-seaglass-light text-white font-bold text-sm px-6 py-3 rounded-full transition-colors">£5 a month</a>
+          <a href="https://buy.stripe.com/7sY00i9kd56w6QidbU7N60c" class="inline-flex items-center justify-center min-w-[7.5rem] bg-seaglass hover:bg-seaglass-light text-white font-bold text-sm px-6 py-3 rounded-full transition-colors">£10 a month</a>
+          <a href="https://buy.stripe.com/28E28q7c5buU1vY0p87N60d" class="inline-flex items-center justify-center min-w-[7.5rem] bg-seaglass hover:bg-seaglass-light text-white font-bold text-sm px-6 py-3 rounded-full transition-colors">£25 a month</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ═══ PARTNER — merged, simplified ═══ -->
 <section id="partner" class="py-24 lg:py-32 bg-cream">
   <div class="max-w-7xl mx-auto px-6 lg:px-10">
@@ -1339,34 +1370,6 @@ tailwind.config = {
       </h2>
     </div>
     <div class="space-y-3 reveal" id="faq-list"></div>
-  </div>
-</section>
-
-<!-- ═══ DONATE ═══ -->
-<section id="donate" class="py-20 lg:py-24 bg-white">
-  <div class="max-w-3xl mx-auto px-6 lg:px-10 text-center">
-    <div class="text-seaglass text-[11px] font-bold uppercase tracking-[0.25em] mb-3">Personal donations</div>
-    <h2 class="font-display font-800 text-ocean text-3xl lg:text-4xl leading-tight tracking-tight mb-5">Make a donation</h2>
-    <p class="text-ink-muted text-lg leading-relaxed mb-10">Your donation helps Mind Thrive Wellbeing continue our work supporting people affected by mental health difficulties and domestic abuse. You can make a one-off or regular donation to support our work.</p>
-    <div class="space-y-8">
-      <div>
-        <div class="text-xs font-bold text-ink-muted uppercase tracking-widest mb-4">One-off</div>
-        <div class="flex flex-wrap justify-center gap-3">
-          <a href="https://donate.stripe.com/cNieVc8g99mM3E68VE7N608" class="inline-flex items-center justify-center min-w-[7.5rem] bg-seaglass hover:bg-seaglass-light text-white font-bold text-sm px-6 py-3 rounded-full transition-colors">£10</a>
-          <a href="https://donate.stripe.com/7sY5kCdAt6aA0rUb3M7N609" class="inline-flex items-center justify-center min-w-[7.5rem] bg-seaglass hover:bg-seaglass-light text-white font-bold text-sm px-6 py-3 rounded-full transition-colors">£25</a>
-          <a href="https://donate.stripe.com/3cIeVc3ZT56wdeGefY7N60a" class="inline-flex items-center justify-center min-w-[7.5rem] bg-seaglass hover:bg-seaglass-light text-white font-bold text-sm px-6 py-3 rounded-full transition-colors">£50</a>
-          <a href="https://donate.stripe.com/dRm6oG8g9eH6gqS7RA7N607" class="inline-flex items-center justify-center min-w-[7.5rem] border-2 border-ocean text-ocean hover:bg-ocean hover:text-white font-bold text-sm px-6 py-3 rounded-full transition-colors">Other amount</a>
-        </div>
-      </div>
-      <div>
-        <div class="text-xs font-bold text-ink-muted uppercase tracking-widest mb-4">Monthly</div>
-        <div class="flex flex-wrap justify-center gap-3">
-          <a href="https://buy.stripe.com/aFaaEW3ZTgPegqSefY7N60b" class="inline-flex items-center justify-center min-w-[7.5rem] bg-seaglass hover:bg-seaglass-light text-white font-bold text-sm px-6 py-3 rounded-full transition-colors">£5 a month</a>
-          <a href="https://buy.stripe.com/7sY00i9kd56w6QidbU7N60c" class="inline-flex items-center justify-center min-w-[7.5rem] bg-seaglass hover:bg-seaglass-light text-white font-bold text-sm px-6 py-3 rounded-full transition-colors">£10 a month</a>
-          <a href="https://buy.stripe.com/28E28q7c5buU1vY0p87N60d" class="inline-flex items-center justify-center min-w-[7.5rem] bg-seaglass hover:bg-seaglass-light text-white font-bold text-sm px-6 py-3 rounded-full transition-colors">£25 a month</a>
-        </div>
-      </div>
-    </div>
   </div>
 </section>
 
